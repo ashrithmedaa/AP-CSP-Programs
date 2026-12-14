@@ -135,7 +135,7 @@ for day in range(1, number_of_days + 1):
     print(f"Day {day}: Population size: {population:.2f}")
 
 #13
-for i in range(7, -1, -1):
+for i in range(7, -1, -1): # Extra star layer as extra
     for j in range(i+1):
         print("*", end="")
     print()
