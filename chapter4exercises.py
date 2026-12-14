@@ -124,7 +124,6 @@ for year in range(1, 26):
 
 #12
 
-# Write a program that predicts the approximate size of a population of organisms. The application should prompt the user to enter the starting number of organisms, the average daily population increase (as a percentage), and the number of days the organisms will be left to multiply. For example, assume the user enters the following values:
 
 starting_number = int(input("Enter the starting number of organisms: "))
 average_daily_increase = float(input("Enter the average daily population increase (as a percentage): "))
@@ -136,5 +135,14 @@ for day in range(1, number_of_days + 1):
     print(f"Day {day}: Population size: {population:.2f}")
 
 #13
+for i in range(6, -1, -1):
+    for j in range(i+1):
+        print("*", end="")
+    print()
 
-
+#14
+for i in range(6):
+    print("#", end="")
+    for j in range(i):
+        print(" ", end="")
+    print("#")
